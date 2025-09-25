@@ -1,0 +1,21 @@
+{
+  "name": "web-dev-recuperacao-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "API REST de Gerenciamento de Tarefas (CRUD em memória)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "api",
+    "crud"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0" 
+  }
+}
